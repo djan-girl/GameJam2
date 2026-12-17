@@ -15,5 +15,10 @@
 			"Name": "OpenImageDenoise",
 			"Enabled": false
 		}
+	],
+	"TargetPlatforms": [
+		"Linux",
+		"Mac",
+		"Windows"
 	]
 }
